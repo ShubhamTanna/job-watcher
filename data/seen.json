@@ -2,28 +2,28 @@
  "companies": {
   "BCG": {
    "first_run": "2026-11-07",
-   "last_listed": 122,
-   "last_run": "2026-12-03"
+   "last_listed": 119,
+   "last_run": "2026-12-04"
   },
   "BearingPoint": {
    "first_run": "2026-11-07",
    "last_listed": 15,
-   "last_run": "2026-12-03"
+   "last_run": "2026-12-04"
   },
   "FTI Consulting": {
    "first_run": "2026-11-07",
    "last_listed": 2,
-   "last_run": "2026-12-03"
+   "last_run": "2026-12-04"
   },
   "Kearney": {
    "first_run": "2026-11-07",
-   "last_listed": 158,
-   "last_run": "2026-12-03"
+   "last_listed": 159,
+   "last_run": "2026-12-04"
   },
   "L.E.K. Consulting": {
    "first_run": "2026-11-07",
    "last_listed": 11,
-   "last_run": "2026-12-03"
+   "last_run": "2026-12-04"
   },
   "Marsh McLennan": {
    "first_run": "2026-11-07",
@@ -32,8 +32,8 @@
   },
   "ZS": {
    "first_run": "2026-11-07",
-   "last_listed": 279,
-   "last_run": "2026-12-03"
+   "last_listed": 283,
+   "last_run": "2026-12-04"
   }
  },
  "jobs": {
@@ -381,6 +381,7 @@
   "Kearney::sg8EluOWQe4nKiNLRcJTHg": "2026-11-21",
   "Kearney::tbmKkI8-VJZgniCB09nqvQ": "2026-11-07",
   "Kearney::txjvty_BipZfRhNHpzaQ1Q": "2026-11-07",
+  "Kearney::ubJiYMRtH2O2sCh67ZINaQ": "2026-12-04",
   "Kearney::ulFk04LOwYLr0kesFP1IRQ": "2026-11-07",
   "Kearney::vLcYDOPxJb3VA1xMfcNHpQ": "2026-11-07",
   "Kearney::vXrdb2VhUsVVRusAWEKEtg": "2026-11-07",
@@ -537,6 +538,7 @@
   "ZS::23903": "2026-11-07",
   "ZS::23939": "2026-11-07",
   "ZS::23961": "2026-11-07",
+  "ZS::23967": "2026-12-04",
   "ZS::23990": "2026-11-07",
   "ZS::24057": "2026-11-07",
   "ZS::24070": "2026-11-07",
@@ -619,6 +621,7 @@
   "ZS::33672": "2026-11-07",
   "ZS::33725": "2026-11-07",
   "ZS::33729": "2026-11-07",
+  "ZS::33735": "2026-12-04",
   "ZS::33736": "2026-11-07",
   "ZS::33752": "2026-11-07",
   "ZS::33759": "2026-11-07",
@@ -867,6 +870,7 @@
   "ZS::90621": "2026-12-01",
   "ZS::90654": "2026-12-01",
   "ZS::90918": "2026-12-01",
-  "ZS::90951": "2026-12-03"
+  "ZS::90951": "2026-12-03",
+  "ZS::91446": "2026-12-04"
  }
 }
