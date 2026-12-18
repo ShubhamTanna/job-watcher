@@ -2,28 +2,28 @@
  "companies": {
   "BCG": {
    "first_run": "2026-11-07",
-   "last_listed": 117,
-   "last_run": "2026-12-17"
+   "last_listed": 119,
+   "last_run": "2026-12-18"
   },
   "BearingPoint": {
    "first_run": "2026-11-07",
    "last_listed": 23,
-   "last_run": "2026-12-17"
+   "last_run": "2026-12-18"
   },
   "FTI Consulting": {
    "first_run": "2026-11-07",
-   "last_listed": 2,
-   "last_run": "2026-12-17"
+   "last_listed": 1,
+   "last_run": "2026-12-18"
   },
   "Kearney": {
    "first_run": "2026-11-07",
    "last_listed": 0,
-   "last_run": "2026-12-17"
+   "last_run": "2026-12-18"
   },
   "L.E.K. Consulting": {
    "first_run": "2026-11-07",
    "last_listed": 10,
-   "last_run": "2026-12-17"
+   "last_run": "2026-12-18"
   },
   "Marsh McLennan": {
    "first_run": "2026-11-07",
@@ -219,6 +219,8 @@
   "BCG::71399": "2026-12-14",
   "BCG::71663": "2026-12-15",
   "BCG::71664": "2026-12-15",
+  "BCG::72686": "2026-12-18",
+  "BCG::72720": "2026-12-18",
   "BearingPoint::T7802230": "2026-11-07",
   "BearingPoint::T8173362": "2026-11-07",
   "BearingPoint::T8267529": "2026-11-07",
